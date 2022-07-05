@@ -1,10 +1,10 @@
 **Welcome to the Azure Developer CLI wiki!**
 
-The Azure Developer CLI (azd) is a developer-centric command-line interface (CLI) tool for building Azure applications. To get started, [pick your template](https://aka.ms/azure-dev/templates), and follow the instructions in the template README to get code and deploy the sample app, for example: 
+The Azure Developer CLI (azd) is a developer-centric command-line interface (CLI) tool for building Azure applications. 
 
-    ```
-    azd up --template todo-nodejs-mongo
-    ```
+To get started, [pick your template](https://aka.ms/azure-dev/templates), and follow the instructions in the template README to get code and deploy the sample app, for example: 
+    
+`azd up --template todo-nodejs-mongo`
 
 ## Learn more
 The CLI is a set of commands that allow you to use the same workflow for all Azure Developer CLI templates, DevOps workflows, and IDE. The quickest way to learn more is to explore the list of links below. This will increase your knowledge of the CLI, help you discover new templates, get you started with VS Code, and guide you through creating your own project you can use with Azure Developer CLI. You can also check out the links on the right navigation for additional resources.
