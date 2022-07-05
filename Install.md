@@ -1,0 +1,37 @@
+## Install/Upgrade Azure Developer CLI
+
+Before you get started, ensure you have the following tools installed on your local machine:
+
+- [Git](https://git-scm.com/)
+- [GitHub CLI v2.3+](https://github.com/cli/cli)
+- [Azure CLI (v 2.30.0+)](https://docs.microsoft.com/cli/azure/install-azure-cli)
+- Azure Developer standalone cli (azd)
+
+The installation scripts can also be used to update `azd` in place. Run the script again to install the latest available version.
+
+Windows: 
+
+```powershell
+powershell -c "Set-ExecutionPolicy Bypass Process -Force; irm 'https://aka.ms/install-azd.ps1' | iex"
+```
+
+MacOS/Linux: 
+
+```
+curl -fsSL https://aka.ms/install-azd.sh | bash
+```
+
+## Install the VS Code extension 
+
+1. Download the extension from https://aka.ms/azure-dev/vsix
+2. In vscode
+    1. Open "Extensions" (Ctrl+Shift+X)
+    2. Click the `...` menu at top of Extensions sidebar
+    3. Click "Install from VSIX"
+    4. Select location of downloaded file
+
+
+## Azure Developer CLI Templates
+
+Refer to [Sample templates](https://aka.ms/azure-dev/templates)
+
