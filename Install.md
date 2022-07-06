@@ -21,6 +21,22 @@ MacOS/Linux:
 curl -fsSL https://aka.ms/install-azd.sh | bash
 ```
 
+## Uninstall Azure Developer CLI
+
+To uninstall the Azure Developer CLI:
+
+Windows:
+
+```
+powershell -c "Set-ExecutionPolicy Bypass Process -Force; irm 'https://aka.ms/uninstall-azd.ps1' | iex"
+```
+
+Linux/MacOS:
+
+```
+curl -fsSL https://aka.ms/uninstall-azd.sh | bash
+```
+
 ## Install the VS Code extension 
 
 1. Download the extension from https://aka.ms/azure-dev/vsix
