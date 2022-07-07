@@ -23,7 +23,7 @@ curl -fsSL https://aka.ms/install-azd.sh | bash
 
 ## Docker container
 
-The `az-dev-cli-apps` container includes prerequisites. 
+Make sure you have [Docker Desktop](https://docs.docker.com/desktop/#download-and-install) installed. Run the following command to get the `az-dev-cli-apps` container that includes all the prerequisites. 
 
 ```
 docker run -it mcr.microsoft.com/azure-dev-cli-apps:latest
