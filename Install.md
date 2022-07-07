@@ -21,6 +21,14 @@ MacOS/Linux:
 curl -fsSL https://aka.ms/install-azd.sh | bash
 ```
 
+## Docker container
+
+The `az-dev-cli-apps` container includes prerequisites. 
+
+```
+docker run -it mcr.microsoft.com/azure-dev-cli-apps:latest
+```
+
 ## Uninstall Azure Developer CLI
 
 To uninstall the Azure Developer CLI:
