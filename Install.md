@@ -9,15 +9,17 @@ Before you get started, ensure you have the following tools installed on your lo
 
 The installation scripts can also be used to update `azd` in place. Run the script again to install the latest available version.
 
+For advanced install scenarios see [Azure Developer CLI Installer Scripts](https://github.com/Azure/azure-dev/blob/main/cli/installer/README.md#advanced-installation-scenarios)
+
 Windows: 
 
 ```powershell
-powershell -c "Set-ExecutionPolicy Bypass Process -Force; irm 'https://aka.ms/install-azd.ps1' | iex"
+powershell -ex AllSigned -c "Invoke-RestMethod 'https://aka.ms/install-azd.ps1' | Invoke-Expression"
 ```
 
 MacOS/Linux: 
 
-```
+```bash
 curl -fsSL https://aka.ms/install-azd.sh | bash
 ```
 
@@ -25,7 +27,7 @@ curl -fsSL https://aka.ms/install-azd.sh | bash
 
 Make sure you have [Docker Desktop](https://docs.docker.com/desktop/#download-and-install) installed. Run the following command to get the `az-dev-cli-apps` container that includes all the prerequisites. 
 
-```
+```bash
 docker run -it mcr.microsoft.com/azure-dev-cli-apps:latest
 ```
 
@@ -35,13 +37,13 @@ To uninstall the Azure Developer CLI:
 
 Windows:
 
-```
-powershell -c "Set-ExecutionPolicy Bypass Process -Force; irm 'https://aka.ms/uninstall-azd.ps1' | iex"
+```powershell
+powershell -ex AllSigned -c "Invoke-RestMethod 'https://aka.ms/uninstall-azd.ps1' | Invoke-Expression"
 ```
 
 Linux/MacOS:
 
-```
+```bash
 curl -fsSL https://aka.ms/uninstall-azd.sh | bash
 ```
 
