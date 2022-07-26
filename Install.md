@@ -7,7 +7,9 @@ Before you get started, ensure you have the following tools installed on your lo
 - [Azure CLI (v 2.38.0+)](https://docs.microsoft.com/cli/azure/install-azure-cli)
 - Azure Developer CLI (azd)
 
-The installation scripts can also be used to update `azd` in place. Run the script again to install the latest available version.
+The installation scripts can also be used to update `azd` in place. Run the script again to install the latest available released version. 
+
+To install daily test builds of `azd` see [Download from daily builds](https://github.com/Azure/azure-dev/blob/main/cli/installer/README.md#download-from-daily-builds)
 
 For advanced install scenarios see [Azure Developer CLI Installer Scripts](https://github.com/Azure/azure-dev/blob/main/cli/installer/README.md#advanced-installation-scenarios)
 
