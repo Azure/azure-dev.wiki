@@ -3,8 +3,7 @@
 Before you get started, ensure you have the following tools installed on your local machine:
 
 - [Git](https://git-scm.com/)
-- [GitHub CLI v2.3+](https://github.com/cli/cli)
-- [Azure CLI (v 2.38.0+)](https://docs.microsoft.com/cli/azure/install-azure-cli)
+- [GitHub CLI v2.3+](https://github.com/cli/cli) (only required for `azd pipeline config` when using GitHub Actions)
 - Azure Developer CLI (azd)
 
 The installation scripts can also be used to update `azd` in place. Run the script again to install the latest available released version. 
